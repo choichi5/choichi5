@@ -1,4 +1,4 @@
-![같은 방향으로 걷는 회색 늑대와 사족보행 로봇](./wolf-and-quadruped.png)
+![달이 뜬 설원에 홀로 선 늑대를 담은 흑백 배너](./moonlit-wolf.png)
 
 # 최치혁
 
