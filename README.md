@@ -1,4 +1,4 @@
-![달이 뜬 설원에 홀로 선 늑대를 담은 흑백 배너](./moonlit-wolf.png)
+![정장을 입은 늑대가 마징가와 건담 장난감을 갖고 노는 컬러 GIF 배너](./assets/banners/wolf-color.gif)
 
 # 최치혁
 
@@ -34,5 +34,6 @@
 | --- | --- | --- |
 | **[모델 예측 순항 제어](https://github.com/choichi5/MPC_CHI)** | 앞차가 급제동할 때 가속도 제약이 차량의 응답을 어떻게 바꾸는지 실험한 제어기 | MATLAB, Simulink |
 | **[민원 핑퐁 종결자](https://github.com/choichi5/BeMyAgent)** | 민원 답변과 관할 규칙을 대조해 이송·재검토 요청문을 작성하는 팀 NoSlopPlz의 출품작 | Python, MCP |
+| **[3자유도 로봇팔 하이브리드 힘·위치 제어](https://github.com/choichi5/robotsys)** | 벽을 10 N으로 누르며 벽면을 따라 이동하는 로봇팔 제어 시뮬레이션 | MATLAB, Simulink |
 
 [전체 저장소 보기](https://github.com/choichi5?tab=repositories)
