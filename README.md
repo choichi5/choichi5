@@ -25,7 +25,7 @@
 ## HONOR
 
 [![🥉 로봇 컨소시엄 포트폴리오 동상](https://img.shields.io/badge/%F0%9F%A5%89%20%EB%A1%9C%EB%B4%87%20%EC%BB%A8%EC%86%8C%EC%8B%9C%EC%97%84%20%ED%8F%AC%ED%8A%B8%ED%8F%B4%EB%A6%AC%EC%98%A4%20%EB%8F%99%EC%83%81-B87333?style=plastic)](./assets/honors/2025-robot-consortium-portfolio-award.pdf)
-![🏆 웨어러블 로봇 경진대회 우수상](https://img.shields.io/badge/%F0%9F%8F%86%20%EC%9B%A8%EC%96%B4%EB%9F%AC%EB%B8%94%20%EB%A1%9C%EB%B4%87%20%EA%B2%BD%EC%A7%84%EB%8C%80%ED%9A%8C%20%EC%9A%B0%EC%88%98%EC%83%81-D97706?style=plastic)
+[![🏆 웨어러블 로봇 경진대회 우수상](https://img.shields.io/badge/%F0%9F%8F%86%20%EC%9B%A8%EC%96%B4%EB%9F%AC%EB%B8%94%20%EB%A1%9C%EB%B4%87%20%EA%B2%BD%EC%A7%84%EB%8C%80%ED%9A%8C%20%EC%9A%B0%EC%88%98%EC%83%81-D97706?style=plastic)](./assets/honors/2025-wearable-robot-competition-award.jpg)
 [![✨ AI HACKATHON TOP200 FINALIST](https://img.shields.io/badge/%E2%9C%A8%20AI%20HACKATHON%20TOP200%20FINALIST-7C3AED?style=plastic)](https://github.com/choichi5/chi_md)
 
 ## Projects
