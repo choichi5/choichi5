@@ -16,7 +16,6 @@
 
 ## Certification
 
-- **로봇SW개발기사**
 - **ADsP**
 - **OPIC IH**
 - **JLPT N2**
