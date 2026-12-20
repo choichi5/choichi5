@@ -1,6 +1,6 @@
 ![정장을 입은 늑대가 마징가와 건담 장난감을 갖고 노는 컬러 GIF 배너](./assets/banners/wolf-color.gif)
 
-# 최치혁
+# C.H. CHOI
 
 **로봇 제어 · AI 개발**
 
