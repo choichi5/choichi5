@@ -32,7 +32,6 @@
 | 프로젝트 | 무엇을 만들었나 | 사용 기술 |
 | --- | --- | --- |
 | **[MPC](https://github.com/choichi5/MPC_CHI)** | 앞차가 급제동할 때 가속도 제약이 차량의 응답을 어떻게 바꾸는지 실험한 제어기 | MATLAB, Simulink |
-| **[민원 핑퐁 종결자](https://github.com/choichi5/BeMyAgent)** | 민원 답변과 관할 규칙을 대조해 이송·재검토 요청문을 작성하는 팀 NoSlopPlz의 출품작 | Python, MCP |
 | **[3DOF Manipulator Force Hybrid Control](https://github.com/choichi5/robotsys)** | 벽을 10 N으로 누르며 벽면을 따라 이동하는 로봇팔 제어 시뮬레이션 | MATLAB, Simulink |
 | **[DC Motor Control System](https://github.com/choichi5/control-sys-design)** | 상태 피드백·관측기·적분 제어를 적용해 목표 속도 추종과 외란 응답을 비교한 DC 모터 시뮬레이션 | MATLAB, Simulink |
 
